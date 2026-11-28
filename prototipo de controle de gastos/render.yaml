@@ -4,6 +4,7 @@
     runtime: docker
     plan: free
     region: ohio
+     rootDir: "prototipo de controle de gastos"
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /api/health
@@ -20,4 +21,4 @@ databases:
     user: meu_bolso
     plan: free
     region: ohio
-    rootDir: "prototipo de controle de gastos"
+   
