@@ -1,0 +1,111 @@
+body{transition:background-color .2s,color .2s}
+.header-actions{display:flex;align-items:center;gap:9px}
+.theme-button{height:28px;padding:0 9px;display:flex;align-items:center;gap:6px;border:1px solid #d3ded8;border-radius:8px;background:#fff;color:#344c42;font-size:11px;cursor:pointer}
+.theme-button:hover{border-color:#a6beb2}
+.theme-icon{font-size:15px;line-height:1}
+body.dark-theme{background:#111a17;color:#e7f0eb}
+body.dark-theme .brand,body.dark-theme .month-switcher{color:#e7f0eb}
+body.dark-theme .card{background:#1b2722;border-color:#35463e}
+body.dark-theme .icon-button,body.dark-theme .quiet-button,body.dark-theme .filter-button:not(.active),body.dark-theme .theme-button{background:#1b2722;color:#c3d2ca;border-color:#35463e}
+body.dark-theme .filter-button.active{background:#d8eee4;color:#132a21;border-color:#d8eee4}
+body.dark-theme .form-card label,body.dark-theme .date-heading,body.dark-theme .eyebrow,body.dark-theme .breakdown-title,body.dark-theme .location-heading{color:#b3c5bc}
+body.dark-theme .form-card input,body.dark-theme .form-card select,body.dark-theme .search-wrap input,body.dark-theme .money-field,body.dark-theme .type-toggle{background:#202e28;color:#e7f0eb;border-color:#35463e}
+body.dark-theme .money-field input{background:transparent;color:#e7f0eb}
+body.dark-theme .type-option{color:#c3d2ca}
+body.dark-theme .expense-option.active{background:#482e28;color:#ffc2aa}
+body.dark-theme .income-option.active{background:#244239;color:#8ce3c2}
+body.dark-theme .transaction-meta,body.dark-theme .delete-button,body.dark-theme .spending-progress{color:#a6b8af}
+body.dark-theme .date-group+.date-group{border-color:#2b3932}
+body.dark-theme .breakdown-meter{background:#34453c}
+body.dark-theme .progress-track{background:#273e35}
+body.dark-theme .sample-banner{color:#9db9ac;border-color:#43584d}
+body.dark-theme .empty-state{color:#a6b8af}
+@media(max-width:390px){.header-actions{gap:5px}.theme-label{display:none}.theme-button{width:30px;justify-content:center;padding:0}}
+.installment-field{margin-top:9px}
+.installment-field[hidden]{display:none}
+.installment-field label{display:block;margin:10px 0 5px;font-size:10px;font-weight:600;color:#41544a}
+.installment-field select{width:100%;height:33px;padding:0 10px;border:1px solid #d3ded8;border-radius:8px;background:#f4f7f5;color:#1c3329;font:12px Arial,sans-serif}
+.debts-card{padding:14px}
+.debts-card h2{font-size:13px;margin:0 0 12px}
+.debt-total{margin:0 0 11px;color:#08765f;font-size:18px;font-weight:700}
+.debt-total span{display:block;margin-top:3px;color:#718079;font-size:10px;font-weight:400}
+.debt-item{padding:9px 0;border-top:1px solid #edf1ee}
+.debt-heading{display:flex;justify-content:space-between;gap:8px;font-size:11px}
+.debt-heading strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.debt-heading span{color:#bc3c0b;font-weight:700;white-space:nowrap}
+.debt-meta{margin-top:4px;color:#718077;font-size:10px;line-height:1.4}
+.debt-meter{height:3px;margin-top:7px;border-radius:4px;background:#e0e9e4;overflow:hidden}
+.debt-meter span{display:block;height:100%;background:#08765f}
+.debt-empty{padding:12px 0;font-size:11px}
+body.dark-theme .installment-field label{color:#b3c5bc}
+body.dark-theme .installment-field select{background:#202e28;color:#e7f0eb;border-color:#35463e}
+body.dark-theme .debts-card{background:#1b2722;border-color:#35463e}
+body.dark-theme .debt-total{color:#59d0a5}
+body.dark-theme .debt-total span,body.dark-theme .debt-meta{color:#a6b8af}
+body.dark-theme .debt-item{border-color:#2b3932}
+body.dark-theme .debt-heading span{color:#ff8c68}
+body.dark-theme .debt-meter{background:#34453c}
+.profile-controls{display:flex;align-items:center;gap:4px}
+.profile-controls select{max-width:130px;height:28px;padding:0 7px;border:1px solid #d3ded8;border-radius:8px;background:#fff;color:#344c42;font-size:11px}
+.profile-controls button{width:28px;height:28px;border:1px solid #d3ded8;border-radius:8px;background:#fff;color:#344c42;font-size:16px;line-height:1;cursor:pointer}
+.profile-controls button:hover{border-color:#a6beb2}
+.profile-controls button:disabled{opacity:.4;cursor:not-allowed}
+body.dark-theme .profile-controls select,body.dark-theme .profile-controls button{background:#1b2722;color:#c3d2ca;border-color:#35463e}
+@media(max-width:390px){.profile-controls{gap:3px}.profile-controls select{max-width:86px;padding:0 4px}.profile-controls button{width:25px;height:28px}}
+.profile-controls{position:relative;gap:0}
+.profile-controls .profile-trigger{width:auto;height:30px;padding:0 9px 0 5px;display:flex;align-items:center;gap:7px;border:1px solid #d3ded8;border-radius:18px;background:#fff;color:#253b32;font-size:11px;font-weight:600;line-height:1}
+.profile-controls .profile-trigger:hover{border-color:#a6beb2}
+.profile-avatar{width:21px;height:21px;flex:0 0 21px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#078b73;color:#fff;font-size:10px;font-weight:700}
+.profile-chevron{color:#65766d;font-size:13px}
+.profile-menu{position:absolute;z-index:20;top:calc(100% + 7px);left:0;width:202px;padding:7px 5px 8px;border:1px solid #d3ded8;border-radius:11px;background:#fff;box-shadow:0 8px 22px #10231f24}
+.profile-menu[hidden]{display:none}
+.profile-menu-heading{padding:5px 8px 7px;color:#728078;font-size:9px;letter-spacing:.8px}
+.profile-options{max-height:220px;overflow:auto}
+.profile-controls .profile-option{width:100%;height:34px;padding:0 7px;display:flex;align-items:center;gap:8px;border:0;border-radius:7px;background:transparent;color:#243a31;text-align:left;font-size:11px;cursor:pointer}
+.profile-controls .profile-option:hover,.profile-controls .profile-option.selected{background:#f0f5f2}
+.profile-option-name{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.profile-check{color:#08765f;font-size:14px;font-weight:700}
+.profile-menu-divider{height:1px;margin:6px 0;background:#dbe4df}
+.profile-controls .profile-menu-action{width:100%;height:27px;padding:0 8px;border:0;border-radius:6px;background:transparent;color:#64746c;text-align:left;font-size:11px;cursor:pointer}
+.profile-controls .profile-menu-action:hover{background:#f0f5f2;color:#153c30}
+.profile-dialog{width:min(360px,calc(100% - 30px));padding:0;border:1px solid #d3ded8;border-radius:14px;background:#fff;color:#172a22;box-shadow:0 16px 45px #10231f30}
+.profile-dialog::backdrop{background:#0d181480;backdrop-filter:blur(2px)}
+.profile-dialog form,.profile-dialog section{padding:21px}
+.profile-dialog h2{margin:0 0 7px;font-size:17px}
+.profile-dialog p{margin:0 0 16px;color:#718079;font-size:12px;line-height:1.45}
+.profile-dialog label{display:block;margin-bottom:6px;font-size:11px;font-weight:600}
+.profile-dialog input{width:100%;height:38px;padding:0 11px;border:1px solid #d3ded8;border-radius:8px;background:#f4f7f5;color:#1c3329;font:13px Arial,sans-serif}
+.profile-dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:17px}
+.profile-dialog-actions button{min-height:34px;padding:0 12px;border:1px solid #d3ded8;border-radius:8px;background:#fff;color:#344c42;font-size:11px;cursor:pointer}
+.profile-dialog-actions .profile-confirm{border-color:#08765f;background:#08765f;color:#fff;font-weight:700}
+.profile-error{margin:10px 0 0!important;color:#bc3c0b!important}
+.manage-profile-row{min-height:39px;display:flex;align-items:center;gap:8px;border-top:1px solid #edf1ee;font-size:12px}
+.manage-profile-row .profile-avatar{width:23px;height:23px;flex-basis:23px}
+.profile-remove-action{padding:5px 7px;border:1px solid #ead8d2;border-radius:6px;background:#fff;color:#ae3c1c;font-size:10px;cursor:pointer}
+.profile-remove-action:disabled{opacity:.4;cursor:not-allowed}
+body.dark-theme .profile-controls .profile-trigger{background:#1b2722;color:#e7f0eb;border-color:#35463e}
+body.dark-theme .profile-chevron{color:#a6b8af}
+body.dark-theme .profile-menu,body.dark-theme .profile-dialog{background:#1b2722;color:#e7f0eb;border-color:#35463e}
+body.dark-theme .profile-menu-heading,body.dark-theme .profile-dialog p{color:#a6b8af}
+body.dark-theme .profile-controls .profile-option{color:#e7f0eb}
+body.dark-theme .profile-controls .profile-option:hover,body.dark-theme .profile-controls .profile-option.selected,body.dark-theme .profile-controls .profile-menu-action:hover{background:#26372f}
+body.dark-theme .profile-controls .profile-menu-action{color:#b4c6bd}
+body.dark-theme .profile-menu-divider,body.dark-theme .manage-profile-row{border-color:#35463e;background-color:transparent}
+body.dark-theme .profile-dialog input{background:#202e28;color:#e7f0eb;border-color:#35463e}
+body.dark-theme .profile-dialog-actions button{background:#202e28;color:#c3d2ca;border-color:#35463e}
+body.dark-theme .profile-dialog-actions .profile-confirm{background:#08765f;color:#fff;border-color:#08765f}
+body.dark-theme .profile-remove-action{background:#392723;color:#ffad91;border-color:#57382f}
+.income-hidden-field[hidden],.form-row[hidden]{display:none}
+.income-hidden-field{display:block}
+.income-option.active{background:#fae6dc;color:#b83a17}
+body.dark-theme .income-option.active{background:#482e28;color:#ffc2aa}
+.cycle-settings-button{height:28px;padding:0 8px;display:inline-flex;align-items:center;gap:5px;border:1px solid #d3ded8;border-radius:8px;background:#fff;color:#344c42;font-size:10px;white-space:nowrap;cursor:pointer}
+.cycle-settings-button:hover{border-color:#a6beb2}
+.cycle-settings-button>span:first-child{font-size:14px}
+.cycle-dialog select{width:100%;height:38px;padding:0 10px;border:1px solid #d3ded8;border-radius:8px;background:#f4f7f5;color:#1c3329;font:13px Arial,sans-serif}
+.cycle-preview{margin:10px 0 0!important;color:#08765f!important;font-weight:600}
+body.dark-theme .cycle-settings-button{background:#1b2722;color:#c3d2ca;border-color:#35463e}
+body.dark-theme .cycle-dialog select{background:#202e28;color:#e7f0eb;border-color:#35463e}
+body.dark-theme .cycle-preview{color:#59d0a5!important}
+@media(max-width:390px){.cycle-button-label{display:none}.cycle-settings-button{width:28px;justify-content:center;padding:0}.month-switcher{gap:4px;font-size:10px}}
+@media(max-width:390px){.profile-menu{left:auto;right:0}.profile-controls .profile-trigger{max-width:122px;padding-right:7px;gap:5px}.profile-controls .profile-trigger #profile-current-name{max-width:55px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}

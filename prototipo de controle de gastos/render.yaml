@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: meu-bolso
+    runtime: docker
+    plan: free
+    region: ohio
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: meu-bolso-db
+          property: connectionString
+databases:
+  - name: meu-bolso-db
+    databaseName: meu_bolso
+    user: meu_bolso
+    plan: 0.1c-256mb
+    region: ohio
+    diskSizeGB: 1

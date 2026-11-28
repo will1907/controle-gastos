@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf2ef">
+  <title>Criar conta — Meu Bolso</title>
+  <link rel="stylesheet" href="/auth.css?v=1">
+  <script src="/auth.js?v=2" defer></script>
+</head>
+<body data-page="register">
+  <main class="auth-shell">
+    <a class="auth-brand" href="/login.html">Meu Bolso</a>
+    <section class="auth-card">
+      <div class="auth-mark" aria-hidden="true">M</div>
+      <p class="auth-kicker">COMECE A SE ORGANIZAR</p>
+      <h1>Crie sua conta</h1>
+      <p class="auth-intro">Use um nome de usuário e uma senha para começar.</p>
+      <form id="auth-form" novalidate>
+        <label for="username">Nome de usuário</label>
+        <input id="username" name="username" type="text" minlength="3" maxlength="32" autocomplete="username" placeholder="Escolha um nome de usuário" required>
+        <p class="field-hint">De 3 a 32 caracteres: letras, números, ponto, hífen ou sublinhado.</p>
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" maxlength="128" autocomplete="new-password" placeholder="Crie uma senha" required>
+        <ul class="password-rules" aria-label="Requisitos da senha">
+          <li id="rule-digits">Pelo menos 6 números</li>
+          <li id="rule-special">Pelo menos 1 caractere especial</li>
+        </ul>
+        <p id="auth-error" class="auth-message" role="alert"></p>
+        <button class="auth-submit" type="submit">Criar conta</button>
+      </form>
+      <p class="auth-switch">Já tem uma conta? <a href="/login.html">Entrar</a></p>
+    </section>
+    <p class="auth-footer">Suas finanças, organizadas em um só lugar.</p>
+  </main>
+</body>
+</html>

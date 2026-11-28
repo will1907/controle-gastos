@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf2ef">
+  <title>Entrar — Meu Bolso</title>
+  <link rel="stylesheet" href="/auth.css?v=1">
+  <link rel="stylesheet" href="/auth-remember.css?v=1">
+  <script src="/auth.js?v=2" defer></script>
+</head>
+<body data-page="login">
+  <main class="auth-shell">
+    <a class="auth-brand" href="/login.html">Meu Bolso</a>
+    <section class="auth-card">
+      <div class="auth-mark" aria-hidden="true">M</div>
+      <p class="auth-kicker">SEU CONTROLE FINANCEIRO</p>
+      <h1>Bem-vindo de volta</h1>
+      <p class="auth-intro">Entre com seu nome de usuário e senha para acessar seus lançamentos.</p>
+      <form id="auth-form" novalidate>
+        <label for="username">Nome de usuário</label>
+        <input id="username" name="username" type="text" minlength="3" maxlength="32" autocomplete="username" placeholder="Seu nome de usuário" required>
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" maxlength="128" autocomplete="current-password" placeholder="Sua senha" required>
+        <div class="remember-row"><label for="remember-me"><input id="remember-me" name="remember" type="checkbox"><span>Manter logado neste aparelho</span></label></div>
+        <p id="auth-error" class="auth-message" role="alert"></p>
+        <button class="auth-submit" type="submit">Entrar</button>
+      </form>
+      <p class="auth-switch">Ainda não tem uma conta? <a href="/register.html">Criar conta</a></p>
+    </section>
+    <p class="auth-footer">Suas finanças, organizadas em um só lugar.</p>
+  </main>
+</body>
+</html>
