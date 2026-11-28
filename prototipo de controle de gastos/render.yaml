@@ -1,4 +1,4 @@
-services:
+  services:
   - type: web
     name: meu-bolso
     runtime: docker
@@ -20,3 +20,4 @@ databases:
     user: meu_bolso
     plan: free
     region: ohio
+    rootDir: "prototipo de controle de gastos"
