@@ -18,6 +18,5 @@ databases:
   - name: meu-bolso-db
     databaseName: meu_bolso
     user: meu_bolso
-    plan: 0.1c-256mb
+    plan: free
     region: ohio
-    diskSizeGB: 1
